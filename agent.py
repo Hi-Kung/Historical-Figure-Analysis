@@ -141,7 +141,7 @@ def research_person(person_name: str, callbacks=None) -> dict:
                 )
                 if not is_error:
                     profile_content = observation
-                break
+                    break
         return {
             "success": True,
             "output": result["output"],
